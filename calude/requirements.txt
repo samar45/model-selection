@@ -1,0 +1,18 @@
+# Time Series Model Recommender — Dependencies
+# Python 3.9+
+# Install: pip install -r requirements.txt
+
+# ── Core data ────────────────────────────────────────────
+numpy
+pandas
+
+# ── Statistical tests ────────────────────────────────────
+scipy
+statsmodels
+
+# ── Trend analysis ───────────────────────────────────────
+pymannkendall>=1.4.3
+
+# ── File reading ─────────────────────────────────────────
+openpyxl      # Excel .xlsx support
+xlrd            # Excel .xls support

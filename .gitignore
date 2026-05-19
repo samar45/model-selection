@@ -1,0 +1,27 @@
+# Virtual environments
+calude/model_selection/
+calude/Scripts/
+calude/Lib/
+calude/Include/
+calude/pyvenv.cfg
+venv/
+env/
+.venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# PyCharm
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
